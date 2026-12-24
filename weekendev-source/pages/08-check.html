@@ -1,0 +1,49 @@
+<!--META
+{
+ "out": "ai-visibility-check/index.html",
+ "path": "/ai-visibility-check/",
+ "priority": "0.9",
+ "title": "Free AI & Google Visibility Check for Small Business | Weekendev",
+ "desc": "How visible is your business on Google and in AI answers like ChatGPT? Answer 8 quick questions and get an instant visibility score with your top 3 fixes.",
+ "crumbs": [["Free visibility check", "/ai-visibility-check/"]],
+ "scripts": ["/assets/js/quiz.js"],
+ "no_mcta": true
+}
+-->
+<section class="page-hero" style="padding-bottom:clamp(2rem,1rem + 3vw,4rem)">
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+  <div class="hero__orb" aria-hidden="true"></div>
+  <div class="container page-hero__inner">
+    <div data-intro>{{crumbs}}</div>
+    <p class="eyebrow" data-intro>Free · 60 seconds · No email required</p>
+    <h1 class="h1" data-split><span class="ln">How visible is your</span><span class="ln">business, <span class="hl" data-hl="600">really?</span></span></h1>
+    <p class="lead" data-intro>Eight quick questions about how you show up on Google, in Maps and in AI assistants. You'll get an instant score and the three fixes I'd prioritise first.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-label="Visibility check">
+  <div class="container quiz">
+    <div class="quiz__card" data-quiz data-reveal>
+      <noscript><p>This check needs JavaScript. You can <a href="/contact/">contact me directly</a> for a free manual review instead.</p></noscript>
+    </div>
+    <aside class="quiz__side">
+      <div class="card" data-reveal>
+        <span class="card__ico">{{i:shield}}</span>
+        <h2 class="h3">What this checks</h2>
+        <ul class="checklist" style="font-size:.95rem">
+          <li>Google Business Profile &amp; reviews</li>
+          <li>Website speed &amp; structure</li>
+          <li>Consistency &amp; trust signals</li>
+          <li>AI assistant visibility</li>
+        </ul>
+      </div>
+      <div class="card" data-reveal style="background:var(--ink);color:var(--paper)">
+        <h2 class="h3">Prefer a human?</h2>
+        <p style="color:var(--muted-dark)">I'll review your business myself and send you a short video walkthrough. Free, no obligation.</p>
+        <a class="link-arrow" href="/contact/?topic=audit" style="color:var(--hi)">Request a manual review {{i:arrow-ur}}</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+{{cta}}

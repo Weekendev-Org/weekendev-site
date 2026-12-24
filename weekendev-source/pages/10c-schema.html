@@ -1,0 +1,153 @@
+<!--META
+{
+ "out": "blog/schema-markup-for-small-business/index.html",
+ "path": "/blog/schema-markup-for-small-business/",
+ "priority": "0.7",
+ "og_type": "article",
+ "title": "Schema Markup for Small Business, Explained | Weekendev",
+ "desc": "What schema markup is, why Google and AI tools rely on it, and the four types every local business website needs, with a copy-ready example.",
+ "crumbs": [["Blog", "/blog/"], ["Schema Markup Explained", "/blog/schema-markup-for-small-business/"]],
+ "faq": [
+  ["Does schema markup improve rankings?", "Not directly. Google has said structured data isn't a general ranking boost. It helps search engines and AI tools understand your business accurately, and it can make you eligible for richer search results, both of which can lead to more clicks."],
+  ["Do I need a developer to add schema?", "Not always. Most WordPress SEO plugins add basic schema for you, and many website builders handle some of it. For a complete, accurate setup, especially LocalBusiness and Service markup, it's worth having someone check it once."],
+  ["Is FAQ schema still worth adding?", "Google now only shows FAQ rich results for a small number of authoritative government and health sites, so most businesses won't see the expandable FAQs in search. The markup still clearly labels questions and answers, and a good FAQ section is valuable for customers and AI tools either way."],
+  ["Can I add my Google reviews as star-rating schema?", "Google doesn't show star ratings for reviews a business publishes about itself on its own website. You can mention reviews in your content, but don't expect stars in search results from marking them up."]
+ ],
+ "schema": [
+  {"@type": "BlogPosting", "@id": "https://weekendev.com/blog/schema-markup-for-small-business/#article", "headline": "Schema Markup for Small Businesses, Explained Simply", "description": "What schema markup is, why Google and AI tools rely on it, and the four schema types every local small business website should have.", "image": "https://weekendev.com/assets/img/og-image.jpg", "author": {"@id": "https://weekendev.com/#founder"}, "publisher": {"@id": "https://weekendev.com/#business"}, "datePublished": "2026-12-11", "dateModified": "2026-12-11", "mainEntityOfPage": {"@id": "https://weekendev.com/blog/schema-markup-for-small-business/#webpage"}, "inLanguage": "en-AU", "articleSection": "Technical SEO"}
+ ]
+}
+-->
+<section class="page-hero" style="padding-bottom:clamp(2rem,1rem + 3vw,4rem)">
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+  <div class="container page-hero__inner">
+    <div data-intro>{{crumbs}}</div>
+    <div class="article-meta" data-intro><span>Technical</span><span>·</span><span>By P</span><span>·</span><time datetime="2026-12-11">11 December 2026</time><span>·</span><span>6 min read</span></div>
+    <h1 class="h1" data-split style="font-size:clamp(2.2rem,1.4rem + 3.2vw,4.2rem);max-width:20ch"><span class="ln">Schema markup for small businesses,</span><span class="ln"><span class="serif">explained simply</span></span></h1>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container article-layout">
+    <nav class="toc" aria-label="On this page">
+      <b>On this page</b>
+      <a href="#what">What is schema?</a>
+      <a href="#why">Why it matters now</a>
+      <a href="#four">The four types you need</a>
+      <a href="#example">A copy-ready example</a>
+      <a href="#add">How to add and test it</a>
+      <a href="#mistakes">Mistakes to avoid</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <article class="prose">
+      <div class="tldr">
+        <b>The short version</b>
+        <p>Schema markup is a small block of code that labels the facts on your website (your business type, address, hours, services and FAQs) so search engines and AI tools can read them without guessing. It won't magically lift your rankings, but it makes your business easier to understand and recommend. Most local businesses need four types: LocalBusiness, Service, FAQPage and BreadcrumbList.</p>
+      </div>
+
+      <h2 id="what">What is schema markup?</h2>
+      <p>When a person reads "Open Mon–Fri, 8 till 5" on your contact page, they know what it means. A machine has to work it out, and sometimes it gets it wrong. Schema markup (also called <strong>structured data</strong>) removes the guesswork by stating the facts in a standard format that Google, Bing and AI tools all understand.</p>
+      <p>The vocabulary comes from <a href="https://schema.org/" target="_blank" rel="noopener">Schema.org</a>, a shared standard backed by the major search engines. The format Google recommends is <strong>JSON-LD</strong>: a block of code in your page that visitors never see. It doesn't change how your site looks at all.</p>
+
+      <h2 id="why">Why it matters more now</h2>
+      <p>Schema has been around for years, mostly as a way to win "rich results" like recipe cards and event listings. Two things have made it more important for small businesses:</p>
+      <ul>
+        <li><strong>AI answers depend on clear facts.</strong> When ChatGPT, Gemini or Google's AI Overviews recommend a business, they need to be confident about what it is, where it is and what it does. Structured data is one of the clearest ways to state those facts.</li>
+        <li><strong>It connects the dots.</strong> Schema can link your website to your Google Business Profile and social profiles, helping search engines treat them as one business rather than several loose mentions.</li>
+      </ul>
+      <p class="callout"><strong>Be realistic:</strong> Google has said structured data isn't a general ranking boost. Think of it as removing friction. It helps the right systems understand you correctly, which supports everything else you do.</p>
+
+      <h2 id="four">The four schema types every local business needs</h2>
+
+      <h3>1. LocalBusiness (or a more specific type)</h3>
+      <p>This is the foundation. It describes your business: name, logo, address or service area, phone, opening hours, website and links to your other profiles. Use the most specific type that fits, for example <code>Plumber</code>, <code>Dentist</code>, <code>Restaurant</code>, <code>LegalService</code> or <code>HairSalon</code>. Schema.org has types for hundreds of industries; if nothing fits, <code>LocalBusiness</code> or <code>ProfessionalService</code> is fine.</p>
+      <p>Put it on your homepage (and contact page if you like). Multi-location businesses should add one per location page.</p>
+
+      <h3>2. Service</h3>
+      <p>Add <code>Service</code> markup to each service page: the service name, a short description, the area you serve and who provides it. This helps match each page to the specific searches and questions it answers, such as "emergency hot water repair in Preston".</p>
+
+      <h3>3. FAQPage</h3>
+      <p>If a page has a list of questions and answers, <code>FAQPage</code> markup labels each pair clearly. Google now only shows FAQ rich results for a small group of authoritative government and health sites, so you probably won't see expandable FAQs in search. It's still worth doing because it packages your answers in exactly the question-and-answer shape AI tools like to quote.</p>
+
+      <h3>4. BreadcrumbList</h3>
+      <p>Breadcrumbs show where a page sits in your site, for example Home › Services › Blocked Drains. The markup helps Google display a clean path in search results instead of a long URL, and it makes your site structure easier to understand.</p>
+
+      <h3>Nice extras</h3>
+      <ul>
+        <li><strong>Person:</strong> for the owner or key experts, especially if expertise is part of what you sell.</li>
+        <li><strong>Article or BlogPosting:</strong> for blog posts, with the author and date.</li>
+        <li><strong>Product:</strong> if you sell products online, with price and availability.</li>
+      </ul>
+
+      <h2 id="example">A copy-ready example</h2>
+      <p>Here's simple LocalBusiness markup for a made-up plumbing business. Swap in your own details, keep the structure, and make sure every fact matches what's visible on your page and your Google Business Profile.</p>
+<pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Plumber",
+  "name": "Example Plumbing Co",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/logo.png",
+  "image": "https://www.example.com/team.jpg",
+  "telephone": "+61 3 9000 0000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12 Sample Street",
+    "addressLocality": "Preston",
+    "addressRegion": "VIC",
+    "postalCode": "3072",
+    "addressCountry": "AU"
+  },
+  "areaServed": ["Preston", "Reservoir", "Northcote", "Thornbury"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "07:00",
+    "closes": "17:00"
+  }],
+  "sameAs": [
+    "https://www.facebook.com/exampleplumbing",
+    "https://www.instagram.com/exampleplumbing"
+  ]
+}
+&lt;/script&gt;</code></pre>
+      <p>If you work from home and visit customers, leave out the street address and use <code>areaServed</code> on its own, matching how your Google Business Profile is set up.</p>
+
+      <h2 id="add">How to add it and check it works</h2>
+      <h3>Adding it</h3>
+      <ul>
+        <li><strong>WordPress:</strong> SEO plugins such as Yoast SEO and Rank Math add basic schema automatically, and let you set your business type and details. Check what they output before adding more, so you don't end up with duplicates.</li>
+        <li><strong>Website builders (Wix, Squarespace, Shopify):</strong> most add some schema automatically. For anything extra, paste a JSON-LD block into the page's custom code or header settings.</li>
+        <li><strong>Custom sites:</strong> add the JSON-LD block into each page's HTML, ideally from a template so it stays consistent.</li>
+      </ul>
+      <h3>Testing it</h3>
+      <ol>
+        <li>Run the page through Google's <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Rich Results Test</a> to catch errors that affect Google.</li>
+        <li>Use the <a href="https://validator.schema.org/" target="_blank" rel="noopener">Schema Markup Validator</a> to check everything else is valid.</li>
+        <li>After a few weeks, check the enhancement reports in Google Search Console for warnings across your whole site.</li>
+      </ol>
+
+      <h2 id="mistakes">Mistakes to avoid</h2>
+      <ul>
+        <li><strong>Marking up things that aren't on the page.</strong> Schema should describe visible content. Hidden or made-up details break Google's guidelines.</li>
+        <li><strong>Mismatched details.</strong> If your schema says one phone number and your Business Profile says another, you've created confusion rather than clarity.</li>
+        <li><strong>Self-serving review stars.</strong> Google doesn't show star ratings for reviews a business publishes about itself, and fake reviews are illegal in Australia.</li>
+        <li><strong>Set and forget.</strong> When your hours, address or services change, update the schema too.</li>
+        <li><strong>Duplicates from several plugins.</strong> Two plugins each adding LocalBusiness markup can contradict each other. Use one source.</li>
+      </ul>
+      <p>Not sure what your site has now? Schema is part of every <a href="/services/ai-search-optimisation/">AI search optimisation</a> and <a href="/services/seo/">SEO</a> engagement I do, or start with the <a href="/ai-visibility-check/">free visibility check</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq" style="display:block">{{faq}}</div>
+
+      <div class="author-box">
+        <span class="logo__mark" aria-hidden="true">w</span>
+        <p><strong>Written by P</strong>, a Melbourne-based SEO specialist and the founder of Weekendev, helping small businesses get online fast and get found on Google and in AI search. <a href="/about/">More about P</a>.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+{{related}}
+
+{{cta}}

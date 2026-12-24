@@ -1,0 +1,39 @@
+<!--META
+{
+ "out": "blog/index.html",
+ "path": "/blog/",
+ "priority": "0.7",
+ "title": "SEO & AI Search Blog for Small Businesses | Weekendev",
+ "desc": "Plain-English guides on SEO, local SEO and AI search optimisation for small business owners. Practical advice from Melbourne SEO consultant P.",
+ "crumbs": [["Blog", "/blog/"]],
+ "page_type": "CollectionPage"
+}
+-->
+<section class="page-hero">
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+  <div class="hero__orb" aria-hidden="true"></div>
+  <div class="container page-hero__inner">
+    <div data-intro>{{crumbs}}</div>
+    <h1 class="h1" data-split><span class="ln">Field notes on</span><span class="ln">getting <span class="serif">found.</span></span></h1>
+    <p class="lead" data-intro>Practical, jargon-free guides to SEO and AI search for small business owners. Things you can actually do this week.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-label="Articles">
+  <div class="container">
+    <div class="post-grid">
+      <a class="post-card post-card--feat" href="/blog/ai-search-optimisation-guide/" data-reveal>
+        <div class="post-card__art" aria-hidden="true"><b>AI <span class="serif">search</span></b></div>
+        <div>
+          <div class="post-card__meta"><span>AI Search</span><span>Guide</span><span>5 min read</span></div>
+          <h2 class="h3" style="font-size:clamp(1.5rem,1.2rem + 1vw,2.1rem)">AI Search Optimisation for Small Businesses: A Plain-English Guide</h2>
+          <p>How ChatGPT, Gemini and Google's AI Overviews decide which businesses to recommend, and seven practical steps to make sure yours is one of them.</p>
+          <span class="link-arrow">Read the guide {{i:arrow-ur}}</span>
+        </div>
+      </a>
+      {{blog_cards}}
+    </div>
+  </div>
+</section>
+
+{{cta}}

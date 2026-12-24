@@ -1,0 +1,77 @@
+<!--META
+{
+ "out": "contact/index.html",
+ "path": "/contact/",
+ "priority": "0.9",
+ "title": "Contact Weekendev | Book a Free SEO & AI Search Call",
+ "desc": "Book a free 20-minute call with P, Melbourne SEO and AI search consultant. Tell me about your business and I'll reply within one business day.",
+ "crumbs": [["Contact", "/contact/"]],
+ "page_type": "ContactPage",
+ "no_mcta": true
+}
+-->
+<section class="page-hero" style="padding-bottom:clamp(2rem,1rem + 3vw,4rem)">
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+  <div class="hero__orb" aria-hidden="true"></div>
+  <div class="container page-hero__inner">
+    <div data-intro>{{crumbs}}</div>
+    <h1 class="h1" data-split><span class="ln">Let's get you</span><span class="ln"><span class="hl" data-hl="600">found.</span></span></h1>
+    <p class="lead" data-intro>Tell me a little about your business. I'll take a look at how you show up online before we talk, so our first call is useful from minute one.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0" aria-label="Contact form">
+  <div class="container contact-layout">
+    <div>
+      <ol class="next-steps" data-reveal>
+        <li><b>01</b><div><strong>You send a message</strong><span>Takes about a minute. The more context, the better.</span></div></li>
+        <li><b>02</b><div><strong>I review your visibility</strong><span>Google, Maps and AI assistants, before we speak.</span></div></li>
+        <li><b>03</b><div><strong>Free 20-minute call</strong><span>Your top three opportunities, in plain English. No hard sell.</span></div></li>
+        <li><b>04</b><div><strong>A clear, fixed quote</strong><span>Only if you want one. No obligation, ever.</span></div></li>
+      </ol>
+      <div class="contact-alt" data-reveal>
+        <a href="/ai-visibility-check/"><span><small>Not ready to chat?</small>Take the free visibility check</span>{{i:arrow-ur}}</a>
+      </div>
+    </div>
+
+    <form class="form" name="contact" method="POST" action="/thank-you/" data-netlify="true" netlify-honeypot="company_url" data-contact-form data-reveal>
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hp"><label>Leave this empty <input name="company_url" tabindex="-1" autocomplete="off"></label></p>
+      <div class="form__row">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="form__row">
+        <div class="field"><label for="f-biz">Business name</label><input id="f-biz" name="business" type="text" autocomplete="organization"></div>
+        <div class="field"><label for="f-site">Website <span>(if you have one)</span></label><input id="f-site" name="website" type="url" inputmode="url" placeholder="https://"></div>
+      </div>
+      <fieldset class="field">
+        <legend>What can I help with? <span>(pick any)</span></legend>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="topic" value="ai-search"><span>AI search</span></label>
+          <label class="chip"><input type="checkbox" name="topic" value="seo"><span>SEO / Local SEO</span></label>
+          <label class="chip"><input type="checkbox" name="topic" value="website"><span>New website</span></label>
+          <label class="chip"><input type="checkbox" name="topic" value="audit"><span>Visibility audit</span></label>
+          <label class="chip"><input type="checkbox" name="topic" value="grow"><span>Monthly growth plan</span></label>
+          <label class="chip"><input type="checkbox" name="topic" value="ai-setup"><span>AI setup</span></label>
+          <label class="chip"><input type="checkbox" name="topic" value="not-sure"><span>Not sure yet</span></label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="f-budget">Rough budget <span>(optional)</span></label>
+        <select id="f-budget" name="budget">
+          <option value="">Prefer not to say</option>
+          <option>Under $1,000</option>
+          <option>$1,000 – $3,000</option>
+          <option>$3,000 – $6,000</option>
+          <option>$6,000+</option>
+          <option>Monthly: under $1,000</option>
+          <option>Monthly: $1,000+</option>
+        </select>
+      </div>
+      <div class="field"><label for="f-msg">Tell me about your business and goals</label><textarea id="f-msg" name="message" required placeholder="What you do, where you're based, and what you'd like more of (calls, bookings, sales…)"></textarea></div>
+      <button class="btn" type="submit" data-magnetic>Send message <span class="btn__ico">{{i:arrow}}</span></button>
+      <p class="form__fine">I reply to every message myself, usually within one business day. Your details are only used to respond to you. See the <a href="/privacy/" style="text-decoration:underline">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
