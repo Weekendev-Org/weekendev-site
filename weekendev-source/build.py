@@ -58,7 +58,7 @@ BUSINESS = {
   "url": SITE + "/",
   "logo": SITE + "/assets/img/icon-512.png",
   "image": SITE + "/assets/img/og-image.jpg",
-  "description": "Weekendev is the SEO and AI search consultancy of P, a Melbourne-based SEO specialist helping small businesses get online fast, rank on Google and get recommended by AI assistants like ChatGPT, Gemini and Perplexity.",
+  "description": "Weekendev is the SEO and AI search consultancy of PG, a Melbourne-based SEO specialist helping small businesses get online fast, rank on Google and get recommended by AI assistants like ChatGPT, Gemini and Perplexity.",
   "founder": {"@id": SITE + "/#founder"},
   "areaServed": [{"@type": "City", "name": "Melbourne"}, {"@type": "Country", "name": "Australia"}],
   "address": {"@type": "PostalAddress", "addressLocality": "Melbourne", "addressRegion": "VIC", "addressCountry": "AU"},
@@ -68,8 +68,8 @@ BUSINESS = {
 PERSON = {
   "@type": "Person",
   "@id": SITE + "/#founder",
-  "name": "P",
-  "jobTitle": "SEO & AI Search Consultant",
+  "name": "PG",
+  "jobTitle": "SEO & AI Search Specialist",
   "worksFor": {"@id": SITE + "/#business"},
   "homeLocation": {"@type": "City", "name": "Melbourne"},
   "url": SITE + "/about/",
@@ -125,7 +125,7 @@ def head(m):
 <meta property="og:image" content="{SITE}/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Weekendev: SEO and AI search consultant for small businesses in Melbourne">
+<meta property="og:image:alt" content="Weekendev: SEO and AI search specialist for small businesses in Melbourne">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(ogt)}">
 <meta name="twitter:description" content="{esc(m["desc"])}">
@@ -208,7 +208,7 @@ def footer(m):
       </div>
       <div class="footer__col">
         <h2>Weekendev</h2>
-        <ul><li><a href="/about/">About P</a></li><li><a href="/projects/">Recent work</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li></ul>
+        <ul><li><a href="/about/">About PG</a></li><li><a href="/projects/">Recent work</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li></ul>
       </div>
       <div class="footer__col">
         <h2>Start here</h2>

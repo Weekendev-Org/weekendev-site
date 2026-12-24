@@ -1,9 +1,9 @@
 # Weekendev
 
-> Weekendev is the SEO and AI search consultancy of P, a Melbourne-based SEO specialist. Weekendev helps small businesses in Australia get online fast, rank on Google Search and Maps, and get recommended by AI assistants such as ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews.
+> Weekendev is the SEO and AI search consultancy of PG, a Melbourne-based SEO specialist. Weekendev helps small businesses in Australia get online fast, rank on Google Search and Maps, and get recommended by AI assistants such as ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews.
 
 Key facts:
-- Founder: P, SEO specialist, Melbourne, Victoria, Australia
+- Founder: PG, SEO specialist, Melbourne, Victoria, Australia
 - Clients: small businesses (professional services, trades, health and NDIS providers, hospitality, retail)
 - Working model: works directly with clients, month-to-month plans, plain-English reporting
 - Contact: https://weekendev.com/contact/
@@ -21,4 +21,4 @@ Key facts:
 - [How to get more Google reviews (without being awkward)](https://weekendev.com/blog/how-to-get-more-google-reviews/)
 - [Free AI & Google visibility check](https://weekendev.com/ai-visibility-check/)
 - [Recent projects](https://weekendev.com/projects/)
-- [About P](https://weekendev.com/about/)
+- [About PG](https://weekendev.com/about/)

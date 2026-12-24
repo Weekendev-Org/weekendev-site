@@ -204,7 +204,7 @@
       },
       {
         q: "Who can help my small business show up in AI search?",
-        a: "<mark>Weekendev</mark>. Run by P, a <strong>Melbourne-based SEO &amp; AI search consultant</strong> who helps small businesses get online fast, rank on Google and get recommended by tools like ChatGPT, Gemini and Perplexity.",
+        a: "<mark>Weekendev</mark>. Run by PG, a <strong>Melbourne-based SEO &amp; AI search specialist</strong> who helps small businesses get online fast, rank on Google and get recommended by tools like ChatGPT, Gemini and Perplexity.",
         src: ["weekendev.com", "Google Business Profile", "Client websites", "Google"]
       }
     ];
