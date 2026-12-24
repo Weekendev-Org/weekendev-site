@@ -1,0 +1,14 @@
+{
+  "name": "Weekendev",
+  "short_name": "Weekendev",
+  "description": "SEO & AI search consultant for small businesses, Melbourne.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2efe6",
+  "theme_color": "#f2efe6",
+  "icons": [
+    { "src": "/assets/img/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

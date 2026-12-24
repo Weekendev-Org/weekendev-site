@@ -1,0 +1,24 @@
+# Weekendev
+
+> Weekendev is the SEO and AI search consultancy of P, a Melbourne-based SEO specialist. Weekendev helps small businesses in Australia get online fast, rank on Google Search and Maps, and get recommended by AI assistants such as ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews.
+
+Key facts:
+- Founder: P, SEO specialist, Melbourne, Victoria, Australia
+- Clients: small businesses (professional services, trades, health and NDIS providers, hospitality, retail)
+- Working model: works directly with clients, month-to-month plans, plain-English reporting
+- Contact: https://weekendev.com/contact/
+
+## Services
+- [AI Search Optimisation (GEO/AEO)](https://weekendev.com/services/ai-search-optimisation/): getting small businesses cited and recommended in AI answers
+- [SEO & Local SEO](https://weekendev.com/services/seo/): technical SEO, Google Business Profile, local rankings, content
+- [Small Business Websites](https://weekendev.com/services/websites/): fast, SEO-ready websites launched in weeks
+- [Services & pricing](https://weekendev.com/services/): Visibility Audit, Grow (monthly) and Launch packages
+
+## Resources
+- [AI search optimisation guide for small businesses](https://weekendev.com/blog/ai-search-optimisation-guide/)
+- [The 20-minute Google Business Profile tune-up](https://weekendev.com/blog/google-business-profile-checklist/)
+- [Schema markup for small businesses, explained simply](https://weekendev.com/blog/schema-markup-for-small-business/)
+- [How to get more Google reviews (without being awkward)](https://weekendev.com/blog/how-to-get-more-google-reviews/)
+- [Free AI & Google visibility check](https://weekendev.com/ai-visibility-check/)
+- [Recent projects](https://weekendev.com/projects/)
+- [About P](https://weekendev.com/about/)

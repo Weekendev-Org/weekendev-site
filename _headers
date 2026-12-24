@@ -1,0 +1,10 @@
+# Netlify response headers. Netlify already handles HTTPS, www -> weekendev.com and gzip/brotli.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Third-party libraries never change between deploys: let browsers keep them for 30 days.
+/assets/js/vendor/*
+  Cache-Control: public, max-age=2592000
